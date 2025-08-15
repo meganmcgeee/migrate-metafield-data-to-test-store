@@ -1,0 +1,21 @@
+{
+  "name": "migrate-metafield-data-to-test-store",
+  "version": "1.0.0",
+  "description": "Script to copy Shopify structured metafield data (definitions and values) from one store to another",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "copy:definitions": "node src/index.js --copy-definitions --owners ALL",
+    "copy:shop-values": "node src/index.js --copy-shop-metafields"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "keywords": [],
+  "author": ""
+}
